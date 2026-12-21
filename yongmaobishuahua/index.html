@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>用毛笔刷花缝_国画花鸟技法_毛笔点染花缝教程</title>
+<meta name="description" content="用毛笔刷花缝是国画花鸟中重要的点染技巧，本文系统讲解如何用毛笔刷花缝的运笔、用色与练习方法，兼顾初学者入门与进阶提高。">
+<meta name="keywords" content="用毛笔刷花缝,国画花鸟技法,毛笔点染花缝教程,工笔花鸟用笔,写意花鸟"> 
+<meta name="author" content="墨韵花鸟研习社">
+<link rel="canonical" href="https://www.moyunhuabiao.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "墨韵花鸟研习社",
+  "url": "https://www.moyunhuabiao.example/",
+  "description": "专注于用毛笔刷花缝等国画花鸟技法讲解的在线研习平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "墨韵花鸟研习社"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "用毛笔刷花缝时笔头太湿怎么办？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可将笔头在吸水纸上轻按一至两次，让笔肚含墨而不滴墨，再调整笔锋角度接触花缝。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "用毛笔刷花缝适合哪种毛笔？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建议选用兼毫或小号狼毫，兼顾蓄墨量与弹性，便于在花瓣缝隙处做出细腻的点染。"
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f78;
+  --brand-deep:#124a52;
+  --brand-light:#e6f2f3;
+  --accent:#c8732f;
+  --accent-soft:#f6e7d6;
+  --ink:#1b2430;
+  --ink-soft:#4a5568;
+  --line:#d6dee4;
+  --bg:#f7fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,74,82,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,.55vw + 13.4px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--brand);color:#fff;}
+
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.16rem;letter-spacing:.04em;
+  color:var(--brand-deep);
+}
+.logo:hover{text-decoration:none;color:var(--brand-deep);}
+.logo-mark{
+  width:44px;height:44px;flex:0 0 44px;border-radius:12px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;position:relative;font-size:.78rem;line-height:1.15;text-align:center;
+  box-shadow:var(--shadow);
+}
+.logo-mark::after{
+  content:"";position:absolute;inset:5px;border:1px solid rgba(255,255,255,.45);border-radius:8px;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-list{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;align-items:center;}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus{background:var(--brand-light);color:var(--brand-deep);text-decoration:none;}
+.nav-list a.active{background:var(--brand);color:#fff;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 460px at 82% -10%,rgba(200,115,47,.20),transparent 60%),
+    radial-gradient(900px 420px at 8% 110%,rgba(31,111,120,.24),transparent 62%),
+    linear-gradient(160deg,#0f3f47,#1f6f78 58%,#2b8088);
+  color:#eef7f8;
+  padding:clamp(2.6rem,7vw,4.6rem) 0 clamp(2rem,5vw,3.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 16px);
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero-tag{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;font-weight:700;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .8rem;border-radius:999px;color:#eaf5f6;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.32;margin:0 0 1rem;letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:#ffd9ac;}
+.hero p.lead{font-size:clamp(.95rem,1.4vw,1.08rem);color:#d7eaec;margin:0 0 1.6rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(200,115,47,.36);}
+.btn-primary:hover{background:#b0641f;transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf5f6;border-color:rgba(255,255,255,.42);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;margin:0;padding:0;}
+.hero-stats li{font-size:.86rem;color:#c3dee0;}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;letter-spacing:.02em;}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 20px 50px rgba(5,30,34,.42);
+  background:#0c3339;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  padding:.7rem .9rem;font-size:.8rem;color:#cfe3e5;background:rgba(5,30,34,.55);line-height:1.6;
+}
+
+/* ---------- sections ---------- */
+.section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+.section-head{max-width:66ch;margin-bottom:1.8rem;}
+.section-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.2em;margin:0 0 .5rem;text-transform:uppercase;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);line-height:1.4;margin:0 0 .7rem;color:var(--brand-deep);}
+h3{font-size:1.08rem;margin:0 0 .55rem;color:var(--brand-deep);}
+p{margin:0 0 1rem;color:var(--ink-soft);}
+.alt{background:linear-gradient(180deg,#eef5f6,#f7fafb);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* grid cards */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:0 2px 10px rgba(18,74,82,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d5d8;}
+.card p:last-child{margin-bottom:0;}
+.card .num{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:800;font-size:.95rem;margin-bottom:.6rem;
+}
+.card-ic{
+  width:40px;height:40px;border-radius:11px;background:var(--accent-soft);color:#9a5418;
+  display:grid;place-items:center;font-weight:800;margin-bottom:.7rem;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s;}
+.step{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem 1.2rem;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.2rem;
+  width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;box-shadow:0 6px 14px rgba(31,111,120,.34);
+}
+.step h3{margin-top:.5rem;}
+
+/* filter / search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.85rem 1rem;
+  box-shadow:0 2px 10px rgba(18,74,82,.05);
+}
+.toolbar label{font-size:.88rem;color:var(--ink-soft);font-weight:700;}
+.toolbar input[type=search]{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;font-size:.92rem;
+  border:1px solid var(--line);border-radius:10px;background:#fbfdfd;color:var(--ink);
+}
+.toolbar input[type=search]::placeholder{color:#93a3b0;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,120,.28);}
+.result-hint{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem;}
+.empty{
+  display:none;padding:2rem;text-align:center;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* course card */
+.course-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.course{
+  display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s;
+}
+.course:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.course img{aspect-ratio:16/10;object-fit:cover;width:100%;background:#dfe9ea;}
+.course-body{padding:1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.course-meta{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.6rem;}
+.tag{
+  font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-deep);
+}
+.tag.warm{background:var(--accent-soft);color:#96501a;}
+.course p{font-size:.93rem;}
+.course-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);border-radius:999px;padding:.38rem .85rem;font-size:.84rem;font-weight:700;cursor:pointer;
+  transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.like-btn.liked{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);}
+.save-btn{
+  background:none;border:none;cursor:pointer;font-size:.84rem;font-weight:700;color:var(--ink-soft);
+  padding:.38rem .5rem;border-radius:8px;transition:color .18s,background .18s;
+}
+.save-btn:hover{background:#f0f5f6;color:var(--brand-deep);}
+.save-btn.saved{color:var(--accent);}
+
+/* quote / brand */
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.quote-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.blockquote{
+  margin:0;padding:1.3rem 1.5rem;border-left:4px solid var(--accent);
+  background:var(--card);border-radius:0 var(--radius) var(--radius) 0;box-shadow:0 2px 10px rgba(18,74,82,.05);
+}
+.blockquote p{font-size:1.02rem;color:var(--ink);font-style:normal;}
+.blockquote cite{display:block;margin-top:.6rem;font-size:.86rem;color:var(--ink-soft);font-style:normal;}
+
+/* faq */
+.faq{display:grid;gap:.85rem;max-width:900px;}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#b9d5d8;box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.2rem;font-weight:700;color:var(--brand-deep);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.25rem;font-weight:700;color:var(--accent);transition:transform .2s;}
+.faq details[open] summary::after{content:"−";}
+.faq .answer{padding:0 1.2rem 1.1rem;font-size:.94rem;color:var(--ink-soft);}
+
+/* note strip */
+.note-strip{
+  display:flex;gap:1.2rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#eaf5f6;border-radius:18px;padding:1.5rem 1.7rem;box-shadow:var(--shadow);
+}
+.note-strip h2{color:#fff;margin:0 0 .35rem;font-size:1.25rem;}
+.note-strip p{color:#cbe2e5;margin:0;font-size:.93rem;max-width:60ch;}
+.note-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+
+/* footer */
+.site-footer{background:#12333a;color:#c2d6d9;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+.site-footer p{color:#a9c4c8;font-size:.9rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem;}
+.site-footer a{color:#cfe3e5;}
+.site-footer a:hover{color:#ffd9ac;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#93b2b7;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);
+  background:#0f3f47;color:#eaf5f6;padding:.7rem 1.15rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(5,30,34,.34);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(18,74,82,.34);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(9,32,36,.6);display:none;place-items:center;padding:1.2rem;z-index:130;
+}
+.modal.show{display:grid;}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem 1.6rem;
+  box-shadow:0 24px 60px rgba(5,30,34,.4);max-height:84vh;overflow:auto;
+}
+.modal-panel h3{margin-top:0;}
+.modal-panel p{font-size:.94rem;}
+.modal-close{
+  float:right;background:var(--brand-light);border:none;color:var(--brand-deep);width:34px;height:34px;
+  border-radius:50%;font-size:1.05rem;cursor:pointer;font-weight:800;
+}
+.modal-close:hover{background:#cfe3e5;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{order:-1;max-width:640px;}
+  .grid-3,.course-list{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;gap:.2rem;
+    display:none;box-shadow:0 14px 26px rgba(18,74,82,.12);
+  }
+  .nav-list.open{display:flex;}
+  .nav-list a{padding:.7rem .8rem;}
+  .header-inner{position:relative;}
+  .grid-3,.grid-2,.course-list,.steps,.quote-grid,.footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .quote-grid img{aspect-ratio:16/10;}
+  .note-strip{padding:1.3rem;}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%;text-align:center;}
+  .toolbar{padding:.7rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="墨韵花鸟研习社 首页">
+      <span class="logo-mark" aria-hidden="true">墨韵<br>花鸟</span>
+      <span>墨韵花鸟研习社</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="primaryNav">
+        <li><a href="#method" class="active">技法释义</a></li>
+        <li><a href="#steps">四步要诀</a></li>
+        <li><a href="#courses">研习课题</a></li>
+        <li><a href="#guide">用笔指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">研习社</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">国画花鸟 · 点染专题</span>
+        <h1 id="heroTitle">用毛笔刷花缝<br><em>一缝隙里的工笔分寸</em></h1>
+        <p class="lead">用毛笔刷花缝，是花鸟画点染环节中最见功力的细节之一。笔尖轻扫花瓣交叠的缝隙，让颜色在留白与墨色之间自然过渡，花容因此有了层次与呼吸。本文从工具、运笔、用色到练习路径，系统拆解这一技法的要点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#steps">查看四步要诀</a>
+          <a class="btn btn-ghost" href="#courses">挑选研习课题</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>18</strong>实务要点逐条拆解</li>
+          <li><strong>6</strong>可跟练的研习课题</li>
+          <li><strong>3 类</strong>常用笔型适配说明</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1459908676235-d5f02a50184b?auto=format&fit=crop&w=1000&q=70" alt="毛笔笔尖在花瓣缝隙处进行点染的国画示范" loading="eager" width="1000" height="750">
+        <figcaption>笔锋斜入花缝，先取形、再取色，是“用毛笔刷花缝”最基础的一次落笔。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 技法释义 -->
+  <section class="section" id="method" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Interpretation</p>
+        <h2 id="methodTitle">什么是“用毛笔刷花缝”</h2>
+        <p>花缝，指花瓣与花瓣之间、花托与花瓣交界处形成的窄长空隙。用毛笔刷花缝，并不是把缝隙填满，而是借笔尖的提按与水分控制，在狭小缝隙里做出由深到浅、由湿到干的节奏。它决定了整朵花是否有纵深、是否“透气”。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-ic" aria-hidden="true">形</div>
+          <h3>先取形：缝隙要顺着结构</h3>
+          <p>花瓣的朝向决定了花缝的走向。刷花缝之前，先在心中确认瓣根的位置与瓣尖的伸展方向，再让笔锋沿结构斜入，避免把缝隙画成孤立的一条线。形对了，色才不会糊。</p>
+        </article>
+        <article class="card">
+          <div class="card-ic" aria-hidden="true">色</div>
+          <h3>再取色：一缝两色，过渡自然</h3>
+          <p>常见做法是笔肚含淡色、笔尖蘸深色，轻刷时让深色压在缝隙内侧，淡色向瓣面化开。用毛笔刷花缝讲究“色不过界”，深色停在一线，花瓣表面仍保持清透。</p>
+        </article>
+        <article class="card">
+          <div class="card-ic" aria-hidden="true">水</div>
+          <h3>后取韵：水分决定通透度</h3>
+          <p>笔头过湿，花缝会洇成一片；笔头过干，缝隙会显得生涩。理想状态是笔肚含墨、笔尖略干，刷过之后边缘微有飞白，恰好留出花瓣的轮廓与呼吸。</p>
+        </article>
+      </div>
+      <div class="blockquote" style="margin-top:1.6rem;">
+        <p>“花缝不是画出来的，是刷出来的。笔尖走过，颜色自己会找到该停的位置。”</p>
+        <cite>—— 研习社点染课教学札记</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四步要诀 -->
+  <section class="section alt" id="steps" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Four Moves</p>
+        <h2 id="stepsTitle">用毛笔刷花缝的四步要诀</h2>
+        <p>把复杂的动作拆成四步，反复练习即可形成手感。每一步都有明确的判断标准，练完可以对镜自查。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>调笔</h3>
+          <p>兼毫或小号狼毫先蘸清水，笔肚吸水后在吸水纸上按一至两次，再于笔尖蘸取颜料。观察笔尖是否呈尖锥状，若散锋则轻捻笔杆重新收拢。</p>
+        </article>
+        <article class="step">
+          <h3>定缝</h3>
+          <p>用极细的淡墨或淡色轻勾花缝走向，只定位置不定粗细。这一步相当于给刷花缝留出活动余地，避免落笔后无处收锋。</p>
+        </article>
+        <article class="step">
+          <h3>刷染</h3>
+          <p>笔锋与纸面约呈四十五度，从瓣根向瓣尖方向短促轻刷，一笔到底不停顿。需要加深时待第一遍半干后再叠一遍，切忌湿上叠加。</p>
+        </article>
+        <article class="step">
+          <h3>收拾</h3>
+          <p>用干净笔尖沿花缝外侧轻擦，把溢出的颜色收回到轮廓内。最后检查缝隙是否有明显水痕，必要时用干笔轻轻带过，让边缘透气。</p>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem;">四步之间没有绝对顺序，熟练之后“定缝”可以省去，直接以刷染取形。但初学阶段建议完整走完，尤其是“收拾”一步，它决定了花缝是清爽还是脏腻，也最能体现用毛笔刷花缝的细致功夫。</p>
+    </div>
+  </section>
+
+  <!-- 研习课题（可筛选） -->
+  <section class="section" id="courses" aria-labelledby="coursesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Practice Topics</p>
+        <h2 id="coursesTitle">六组可跟练的研习课题</h2>
+        <p>每组课题都围绕用毛笔刷花缝展开，侧重点不同。可按难度或题材筛选，点击收藏标记你想先练的一组。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <label for="searchInput">搜索课题</label>
+        <input type="search" id="searchInput" placeholder="输入关键词，如：牡丹、折枝、飞白……" aria-describedby="resultHint">
+        <div class="chips" role="group" aria-label="按类别筛选">
+          <button class="chip on" data-filter="all">全部</button>
+          <button class="chip" data-filter="入门">入门</button>
+          <button class="chip" data-filter="进阶">进阶</button>
+          <button class="chip" data-filter="写意">写意</button>
+          <button class="chip" data-filter="工笔">工笔</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" role="status" aria-live="polite">共 6 组课题</p>
+
+      <div class="course-list" id="courseList">
+        <article class="course" data-cat="入门 工笔" data-title="牡丹叠瓣花缝 入门 工笔">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=70" alt="牡丹叠瓣缝隙处淡色向深色过渡的工笔点染示范" loading="lazy" width="700" height="437">
+          <div class="course-body">
+            <div class="course-meta"><span class="tag">入门</span><span class="tag warm">工笔</span></div>
+            <h3>牡丹叠瓣花缝</h3>
+            <p>从三层花瓣的遮挡关系入手，练习在重叠处刷出由深到浅的过渡，重点体会笔尖深色的停留位置。</p>
+            <div class="course-foot">
+              <button class="like-btn" data-likes="128" aria-pressed="false">♡ 128</button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="入门 写意" data-title="折枝桃花花缝 入门 写意">
+          <img src="https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?auto=format&fit=crop&w=700&q=70" alt="折枝桃花花瓣之间用毛笔轻刷花缝的写意示范" loading="lazy" width="700" height="437">
+          <div class="course-body">
+            <div class="course-meta"><span class="tag">入门</span><span class="tag warm">写意</span></div>
+            <h3>折枝桃花花缝</h3>
+            <p>桃花瓣薄、缝隙窄，适合练习轻笔快刷。课程侧重控制水分与落笔速度，让花缝留出细微飞白。</p>
+            <div class="course-foot">
+              <button class="like-btn" data-likes="96" aria-pressed="false">♡ 96</button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="进阶 工笔" data-title="玉兰仰瓣深处花缝 进阶 工笔">
+          <img src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&w=700&q=70" alt="玉兰仰瓣内侧花缝反复叠染的工笔技法特写" loading="lazy" width="700" height="437">
+          <div class="course-body">
+            <div class="course-meta"><span class="tag">进阶</span><span class="tag warm">工笔</span></div>
+            <h3>玉兰仰瓣深处花缝</h3>
+            <p>花瓣向上翻卷，缝隙藏在背光处。用毛笔刷花缝时需分两遍叠色，第一遍定形，第二遍提深。</p>
+            <div class="course-foot">
+              <button class="like-btn" data-likes="152" aria-pressed="false">♡ 152</button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="进阶 写意" data-title="紫藤垂瓣密集花缝 进阶 写意">
+          <img src="https://images.unsplash.com/photo-1462530260150-162092dbf011?auto=format&fit=crop&w=700&q=70" alt="紫藤垂落花瓣密集缝隙间的写意点染练习" loading="lazy" width="700" height="437">
+          <div class="course-body">
+            <div class="course-meta"><span class="tag">进阶</span><span class="tag warm">写意</span></div>
+            <h3>紫藤垂瓣密集花缝</h3>
+            <p>密集花穗考验节奏感。课程以三笔一组的方式训练用毛笔刷花缝的连续性，避免局部僵硬。</p>
+            <div class="course-foot">
+              <button class="like-btn" data-likes="73" aria-pressed="false">♡ 73</button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="进阶 工笔" data-title="月季半开的花托接缝 进阶 工笔">
+          <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=700&q=70" alt="月季花托与花瓣接缝处细笔点染的工笔示范" loading="lazy" width="700" height="437">
+          <div class="course-body">
+            <div class="course-meta"><span class="tag">进阶</span><span class="tag warm">工笔</span></div>
+            <h3>月季半开的花托接缝</h3>
+            <p>花托与瓣根的接缝最容易糊。课程给出三步收锋法，让缝隙边缘干净利落，颜色不越界。</p>
+            <div class="course-foot">
+              <button class="like-btn" data-likes="64" aria-pressed="false">♡ 64</button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="入门 写意" data-title="秋菊散瓣的错落花缝 入门 写意">
+          <img src="https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=700&q=70" alt="秋菊花瓣错落处用毛笔刷花缝的写意练习" loading="lazy" width="700" height="437">
+          <div class="course-body">
+            <div class="course-meta"><span class="tag">入门</span><span class="tag warm">写意</span></div>
+            <h3>秋菊散瓣的错落花缝</h3>
+            <p>菊花瓣多且散，缝隙方向各异。课程训练手腕灵活度，用短促笔触分别处理每一处花缝的朝向。</p>
+            <div class="course-foot">
+              <button class="like-btn" data-likes="88" aria-pressed="false">♡ 88</button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有匹配的课题，试试更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <!-- 用笔指南 -->
+  <section class="section alt" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Brush Guide</p>
+        <h2 id="guideTitle">笔、色、纸的搭配指南</h2>
+        <p>用毛笔刷花缝效果好坏，七分在笔、二分在纸、一分在手感。下面把常见搭配拆开讲清楚，方便按自己的条件选择。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>笔型选择：兼毫最稳</h3>
+          <p>兼毫介于软硬之间，蓄墨量适中，适合初学者练习用毛笔刷花缝。小号狼毫弹性强，适合精细的工笔缝隙；羊毫含水量大，更适合大面积晕染，刷花缝时容易失控，需先把水吸干。</p>
+        </article>
+        <article class="card">
+          <h3>颜料调配：深色少、淡色多</h3>
+          <p>刷花缝常用的深浅搭配包括胭脂加淡曙红、花青加淡墨、赭石加藤黄。深色只需笔尖少量蘸取，笔肚保持淡色。深色过多会让整个花瓣发闷，失去通透感。</p>
+        </article>
+        <article class="card">
+          <h3>纸张选择：熟宣与半生熟</h3>
+          <p>工笔刷花缝多用熟宣，吸水慢、不易洇，便于层层叠色。半生熟宣纸适合写意花缝，能留下自然飞白。生宣吸水过快，新手不易控制，建议先从熟宣或半生熟开始。</p>
+        </article>
+        <article class="card">
+          <h3>手感训练：三分钟提按</h3>
+          <p>每次动笔前先在废纸上做三分钟提按练习：笔尖点下、轻提、再按，反复感受笔锋在纸面上的阻力变化。手感建立之后，花缝的深浅过渡会自然许多。</p>
+        </article>
+      </div>
+      <div class="note-strip" style="margin-top:1.8rem;">
+        <div>
+          <h2>想要一份可打印的练习清单？</h2>
+          <p>包含花缝走向、调色比例与自查要点的单页清单，适合放在画案旁边随手对照。</p>
+        </div>
+        <div class="note-actions">
+          <button class="btn btn-primary" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn btn-ghost" id="openModalBtn">领取练习清单</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faqTitle">用毛笔刷花缝的常见问题</h2>
+        <p>以下问题来自研习社学员的真实提问，点击任一问题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>刷花缝时颜色总洇开怎么办？</summary>
+          <div class="answer">多因笔头含水量过高。将笔在吸水纸上轻按一至两次，让笔肚含墨而不滴墨，再斜入花缝。若仍洇开，可等纸面略干后补一遍浅色，把边缘收回来。</div>
+        </details>
+        <details>
+          <summary>用毛笔刷花缝一定要先勾线吗？</summary>
+          <div class="answer">不一定。工笔花鸟常先勾淡线定形，写意则可直接以笔取形。初学者建议先勾极淡的定位线，熟练后逐步省略。</div>
+        </details>
+        <details>
+          <summary>花缝加深时能否湿画叠加？</summary>
+          <div class="answer">不建议。湿画叠加容易让颜色混浊、边界消失。应在第一遍半干时再叠第二遍，颜色层次会更清晰。</div>
+        </details>
+        <details>
+          <summary>不同花瓣的花缝深浅如何安排？</summary>
+          <div class="answer">受光面的花缝浅而窄，背光面的花缝深而略宽。整体遵循“近深远浅、内深外浅”的规律，使花头呈现体积。</div>
+        </details>
+        <details>
+          <summary>每天练多久能形成手感？</summary>
+          <div class="answer">每天专注练习二十至三十分钟，连续三周左右即可形成较稳定的控制力。重点是每次只练一个小环节，而不是一次画完整幅。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 / 联系 -->
+  <section class="section alt" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap quote-grid">
+      <div>
+        <p class="kicker">About Us</p>
+        <h2 id="contactTitle">关于墨韵花鸟研习社</h2>
+        <p>研习社成立于 2019 年，专注于国画花鸟技法的系统拆解与线上教学，核心课程包括用毛笔刷花缝、花瓣点染、折枝构图与设色层次。我们相信技艺来自可重复的练习，因此每一节课都配有明确的操作步骤与自查要点。</p>
+        <p>学员来自不同年龄与基础，从零起点到有意精进的画者，都能在课题列表中找到合适的切入方式。我们鼓励每一位学员从花缝这样的小处开始，慢慢积累对笔与色的掌控。</p>
+        <p>如需了解课题安排或提交练习作品，可通过邮箱与我们联系。每周我们会挑选部分作品进行点评，并在公开课中展示改进思路。</p>
+        <div class="hero-actions" style="margin-bottom:0;">
+          <a class="btn btn-primary" href="#courses">回到课题列表</a>
+          <button class="btn btn-ghost" style="color:var(--brand-deep);border-color:#b9d5d8;background:#fff;" id="openModalBtn2">投稿入口</button>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=70" alt="画案上的毛笔、宣纸与国画颜料，用于花缝刷染练习" loading="lazy" width="900" height="720">
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>墨韵花鸟研习社</h3>
+        <p>专注于用毛笔刷花缝等国画花鸟技法的讲解与练习指导，帮助画者在细节中建立手感的稳定与审美的判断。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#method">技法释义</a></li>
+          <li><a href="#steps">四步要诀</a></li>
+          <li><a href="#courses">研习课题</a></li>
+          <li><a href="#guide">用笔指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>邮箱：hello@moyunhuabiao.example</li>
+          <li>公开课：每周四晚 20:00</li>
+          <li>作品点评：每月第一周</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 墨韵花鸟研习社 · 用毛笔刷花缝专题页</span>
+      <span>内容仅供学习与练习参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">领取用毛笔刷花缝练习清单</h3>
+    <p>清单包含花缝走向判断、常用调色比例与三项自查要点，可在画案旁随手对照。留下邮箱，我们会在一个工作日内发送。</p>
+    <p><strong>练习清单要点预览：</strong></p>
+    <ul style="padding-left:1.2rem;color:var(--ink-soft);font-size:.94rem;">
+      <li>受光面花缝：浅、窄、笔头略干</li>
+      <li>背光面花缝：深、略宽、分两遍叠色</li>
+      <li>收锋标准：边缘干净、无洇渍、无多余水痕</li>
+    </ul>
+    <p style="margin-top:1rem;font-size:.88rem;color:#6b7a88;">发送邮箱：hello@moyunhuabiao.example</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(primaryNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var y = window.scrollY + 130, current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= y) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.course'));
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = currentFilter === 'all' || cat.indexOf(currentFilter) > -1;
+      var matchQ = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var ok = matchCat && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultHint.textContent = '共 ' + shown + ' 组课题';
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+  applyFilters();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+      toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }, function(){
+        toast('复制失败，请手动复制地址栏');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+      catch(e){ toast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(e){
+    if(e) e.preventDefault();
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  document.getElementById('openModalBtn').addEventListener('click', openModal);
+  document.getElementById('openModalBtn2').addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+})();
+</script>
+</body>
+</html>
