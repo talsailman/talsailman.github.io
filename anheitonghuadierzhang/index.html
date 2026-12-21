@@ -1,0 +1,941 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗黑童话第二章猎人_猎人暗黑童话深度解读_暗黑童话猎人人设解析</title>
+<meta name="description" content="暗黑童话第二章猎人专题：解析猎人登场动机、猎场设定与章节叙事结构，梳理关键道具、人物关系与黑暗童话线索，带你读懂第二章的猎杀逻辑。">
+<meta name="keywords" content="暗黑童话第二章猎人,暗黑童话猎人,猎人暗黑童话,暗黑童话第二章解析">
+<meta name="author" content="暗黑童话第二章猎人社">
+<meta property="og:title" content="暗黑童话第二章猎人_猎人暗黑童话深度解读">
+<meta property="og:description" content="从猎场规则到狩猎动机，完整拆解暗黑童话第二章猎人的叙事与世界观。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231b2230'/><path d='M20 66 L50 22 L80 66 Z' fill='%23c9a15a'/><circle cx='50' cy='52' r='9' fill='%231b2230'/></svg>">
+<style>
+:root{
+  --ink:#1b2230;
+  --ink-2:#2a3346;
+  --paper:#f4f1ea;
+  --paper-2:#e8e3d8;
+  --accent:#c9a15a;
+  --accent-2:#8a6a2f;
+  --blood:#8e2f36;
+  --moss:#4d6b53;
+  --text:#222a38;
+  --muted:#6b7386;
+  --line:#d8d1c2;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(27,34,48,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Source Han Serif SC",Georgia,"Songti SC",serif;
+  color:var(--text);
+  background:
+    radial-gradient(1200px 600px at 80% -10%, #2c3a4f 0%, transparent 60%),
+    linear-gradient(180deg,#0f141c 0%, #1b2230 30%, var(--paper) 30.2%, var(--paper) 100%);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent);color:#12161f}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(15,20,28,.86);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(201,161,90,.28);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.06em;
+  color:var(--paper);display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:30px;height:30px;border-radius:8px;flex:0 0 auto;
+  background:linear-gradient(145deg,var(--accent),var(--accent-2));
+  display:grid;place-items:center;color:#141a24;font-size:.8rem;font-weight:900;
+}
+.logo .sub{font-size:.66rem;letter-spacing:.2em;color:#9aa3b5;font-weight:400;display:block}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(201,161,90,.5);
+  color:var(--paper);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:#cfd6e4;font-size:.92rem;
+  transition:background .25s,color .25s,transform .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(201,161,90,.18);color:var(--accent);transform:translateY(-1px)}
+.nav a.active{background:var(--accent);color:#141a24;font-weight:700}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  max-width:1180px;margin:0 auto;padding:3.4rem 1.2rem 4.2rem;
+  color:var(--paper);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero::before{
+  content:"";position:absolute;inset:-40% -20% auto -20%;height:140%;
+  background:radial-gradient(circle at 30% 40%, rgba(201,161,90,.16), transparent 55%);
+  pointer-events:none;
+}
+.hero-copy{position:relative}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--accent);border:1px solid rgba(201,161,90,.45);
+  padding:.25rem .8rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.28;margin:0 0 1rem;
+  font-weight:900;letter-spacing:.01em;
+}
+.hero h1 em{color:var(--accent);font-style:normal}
+.hero p.lead{font-size:1.02rem;color:#c3cbdb;max-width:34em;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.28s;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#141a24;font-weight:700}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(201,161,90,.35)}
+.btn-ghost{border-color:rgba(201,161,90,.55);color:var(--paper)}
+.btn-ghost:hover{background:rgba(201,161,90,.16);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;border:1px solid rgba(201,161,90,.35);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.hero-figure img{aspect-ratio:4/3.4;object-fit:cover;filter:saturate(.85) contrast(1.05)}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;
+  background:linear-gradient(180deg,transparent,rgba(11,15,22,.92));
+  font-size:.82rem;color:#d9dfeb;
+}
+
+/* ===== Layout ===== */
+.container{max-width:1180px;margin:0 auto;padding:0 1.2rem}
+section{scroll-margin-top:76px}
+.section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem;max-width:46em}
+.section-head .kicker{font-size:.75rem;letter-spacing:.24em;color:var(--accent-2);font-weight:700}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2.05rem);margin:.35rem 0 .6rem;font-weight:900;line-height:1.35}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+.dark .section-head h2{color:var(--paper)}
+.dark .section-head p{color:#b6bdcb}
+.dark .section-head .kicker{color:var(--accent)}
+
+/* ===== Overview facts ===== */
+.fact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.fact{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:0 4px 14px rgba(27,34,48,.06);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.fact:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--accent)}
+.fact .num{
+  font-size:1.7rem;font-weight:900;color:var(--accent-2);line-height:1.1;display:block;
+}
+.fact .lbl{font-size:.84rem;color:var(--muted);margin-top:.3rem}
+
+/* ===== Reading body ===== */
+.reading{display:grid;grid-template-columns:1fr 320px;gap:2.4rem;align-items:start}
+.prose p{margin:0 0 1.05rem;font-size:1rem}
+.prose h3{font-size:1.18rem;margin:1.9rem 0 .7rem;color:var(--ink);font-weight:800}
+.prose h3::before{content:"◆";color:var(--accent);font-size:.7em;margin-right:.5rem;vertical-align:middle}
+.prose blockquote{
+  margin:1.4rem 0;padding:1rem 1.2rem;border-left:4px solid var(--accent);
+  background:var(--paper-2);border-radius:0 12px 12px 0;color:#3c4658;font-size:.96rem;
+}
+.prose blockquote cite{display:block;margin-top:.4rem;font-size:.82rem;color:var(--muted);font-style:normal}
+.prose ul{padding-left:1.2rem;margin:0 0 1.1rem}
+.prose li{margin-bottom:.45rem;font-size:.98rem}
+.aside-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:0 6px 20px rgba(27,34,48,.07);position:sticky;top:96px;
+}
+.aside-card h3{font-size:1rem;margin:0 0 .8rem;color:var(--ink)}
+.tag-list{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1rem}
+.tag{
+  font-size:.78rem;padding:.24rem .7rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--paper);color:#4a5468;cursor:pointer;transition:.22s;
+}
+.tag:hover{border-color:var(--accent);color:var(--accent-2);transform:translateY(-1px)}
+.tag.selected{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.toc{list-style:none;padding:0;margin:.4rem 0 0;font-size:.9rem}
+.toc li{padding:.32rem 0;border-bottom:1px dashed var(--line)}
+.toc a:hover{color:var(--accent-2)}
+
+/* ===== Card grid ===== */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--accent)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,20,28,.82);
+  color:var(--accent);font-size:.72rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.08em;
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.04rem;margin:0;font-weight:800;line-height:1.5}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;
+  border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted);
+}
+.heart{
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.18rem .62rem;font-size:.8rem;cursor:pointer;font-family:inherit;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.3rem;transition:.22s;
+}
+.heart:hover{border-color:var(--blood);color:var(--blood)}
+.heart.on{background:var(--blood);border-color:var(--blood);color:#fff}
+.btn-mini{
+  margin-left:auto;background:transparent;border:1px solid var(--accent-2);color:var(--accent-2);
+  border-radius:999px;padding:.18rem .7rem;font-size:.8rem;cursor:pointer;font-family:inherit;transition:.22s;
+}
+.btn-mini:hover{background:var(--accent-2);color:#fff}
+
+/* ===== Search / filter ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.5rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.4rem .5rem .4rem 1rem;min-width:260px;flex:1 1 260px;
+}
+.search-box input{
+  border:none;outline:none;font-family:inherit;font-size:.94rem;background:transparent;
+  width:100%;color:var(--text);
+}
+.search-box button{
+  border:none;background:var(--ink);color:var(--paper);border-radius:999px;
+  padding:.4rem 1rem;font-family:inherit;font-size:.86rem;cursor:pointer;transition:.22s;
+}
+.search-box button:hover{background:var(--accent-2)}
+.filter-chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .9rem;
+  font-size:.84rem;cursor:pointer;font-family:inherit;color:#4a5468;transition:.22s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent-2)}
+.chip.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fff;font-size:.94rem;
+}
+
+/* ===== Dark band ===== */
+.dark{
+  background:linear-gradient(180deg,#141a24 0%,#1e2634 100%);
+  color:var(--paper);padding:3.4rem 0;
+  position:relative;overflow:hidden;
+}
+.dark::after{
+  content:"";position:absolute;right:-10%;top:-30%;width:60%;height:160%;
+  background:radial-gradient(circle,rgba(201,161,90,.12),transparent 60%);pointer-events:none;
+}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;position:relative}
+.quote-card{
+  border:1px solid rgba(201,161,90,.28);border-radius:var(--radius);padding:1.4rem 1.3rem;
+  background:rgba(255,255,255,.03);transition:.3s;
+}
+.quote-card:hover{border-color:var(--accent);transform:translateY(-5px);background:rgba(201,161,90,.07)}
+.quote-card .mark{font-size:2rem;color:var(--accent);line-height:1;font-family:Georgia,serif}
+.quote-card p{font-size:.94rem;color:#c8cfdd;margin:.5rem 0 .9rem}
+.quote-card .who{font-size:.8rem;color:var(--accent);letter-spacing:.1em}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--ink);padding:1rem 1.2rem;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.22s;
+}
+.faq-q:hover{background:var(--paper-2)}
+.faq-q .icon{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;border:1px solid var(--accent-2);
+  color:var(--accent-2);display:grid;place-items:center;font-size:.9rem;transition:transform .3s;
+}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--accent-2);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.94rem;color:#4a5468}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:var(--paper);padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);transition:transform .35s;z-index:120;
+  border:1px solid rgba(201,161,90,.5);
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:var(--accent);border:1px solid rgba(201,161,90,.5);
+  cursor:pointer;font-size:1.1rem;display:grid;place-items:center;z-index:100;
+  opacity:0;visibility:hidden;transition:.3s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--accent-2);color:#fff}
+
+/* ===== Footer ===== */
+.site-footer{background:#12171f;color:#a9b1c1;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.6rem}
+.site-footer h4{color:var(--paper);font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.08);padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7d8698;
+}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero{grid-template-columns:1fr;padding-top:2.4rem;padding-bottom:3rem}
+  .hero-figure{max-width:560px}
+  .reading{grid-template-columns:1fr}
+  .aside-card{position:static}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .quote-grid{grid-template-columns:repeat(2,1fr)}
+  .fact-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:rgba(15,20,28,.97);border-bottom:1px solid rgba(201,161,90,.3);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav.open{max-height:520px}
+  .nav ul{flex-direction:column;padding:.6rem 1.2rem 1rem}
+  .nav a{padding:.62rem .8rem}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .logo .sub{display:none}
+  .card-grid,.quote-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .section{padding:2.4rem 0}
+  .hero h1{font-size:1.75rem}
+  body{line-height:1.8}
+}
+@media (max-width:480px){
+  .fact-grid{grid-template-columns:1fr 1fr}
+  .fact .num{font-size:1.35rem}
+  .search-box{min-width:0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="暗黑童话第二章猎人 首页">
+      <span class="mark">猎</span>
+      <span>暗黑童话第二章猎人
+        <span class="sub">DARK FAIRY TALE · CH.02</span>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#overview" class="active">章节概览</a></li>
+        <li><a href="#reading">猎场解读</a></li>
+        <li><a href="#cast">人物档案</a></li>
+        <li><a href="#lore">道具与规则</a></li>
+        <li><a href="#voices">从业者说</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <span class="eyebrow">章节专题 · 第二夜</span>
+      <h1 id="hero-title">暗黑童话第二章猎人：<em>夜晚不再出版童话</em></h1>
+      <p class="lead">
+        当童话的第二页被翻开，森林里出现了抄着猎弓的人。暗黑童话第二章猎人用一整套狩猎规则替换了旧有的善恶秩序：谁在追，谁在逃，谁把童话的结局重新写了一遍。本页围绕猎人这一核心角色，拆解第二章的叙事骨架、人物动机与意象系统。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#reading">开始阅读解读</a>
+        <a class="btn btn-ghost" href="#cast">查看猎人档案</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="黄昏林间小径上持弓的猎人剪影，对应暗黑童话第二章猎人的狩猎场景" loading="lazy">
+      <figcaption>第二章的关键场景：猎人在黄昏树林边缘完成一次未完成的狩猎。</figcaption>
+    </figure>
+  </section>
+
+  <!-- Overview -->
+  <section class="section container" id="overview" aria-labelledby="overview-title">
+    <div class="section-head">
+      <span class="kicker">CHAPTER OVERVIEW</span>
+      <h2 id="overview-title">暗黑童话第二章猎人 · 章节概览</h2>
+      <p>第二章不再讲公主与狼的旧故事，而是把镜头交给第三章才会登场的“外来者”。猎人既是执行者，也是这一章真正的叙述陷阱。</p>
+    </div>
+
+    <div class="fact-grid">
+      <div class="fact"><span class="num">02</span><span class="lbl">猎人首次登场的章节编号</span></div>
+      <div class="fact"><span class="num">7 段</span><span class="lbl">本章跨越的猎场与场景数</span></div>
+      <div class="fact"><span class="num">1/3</span><span class="lbl">猎人台词占全章比例的估算值</span></div>
+      <div class="fact"><span class="num">48h</span><span class="lbl">故事内时间：从第一声弓响到收网</span></div>
+    </div>
+
+    <div class="prose" style="margin-top:2rem">
+      <p>
+        在暗黑童话第二章猎人的设定里，森林并不是自然的森林，而是一座被规则腌透的猎场。第一章留下的“出口”在这一章被猎人重新封上：他把童话里那些耳熟能详的安慰条款——善有善报、森林会庇护迷路的孩子——一条条替换成带编号的禁令。于是，第二章的张力不再来自怪物，而来自一个清醒地执行狩猎规程的人。
+      </p>
+      <p>
+        这一章最值得玩味的地方在于，猎人从头到尾都没有说过自己没有恶意。他只是不断地重申自己的职责：清点、标记、收束。正因为他回避了“为什么”，暗黑童话第二章猎人的悲剧性与威慑力才同时成立——读者无法简单地把他归档为反派，只能承认他是一种更冷的秩序。
+      </p>
+    </div>
+  </section>
+
+  <!-- Reading + aside -->
+  <section class="section container" id="reading" aria-labelledby="reading-title">
+    <div class="section-head">
+      <span class="kicker">DEEP READING</span>
+      <h2 id="reading-title">猎场解读：规则比怪物更可怕</h2>
+      <p>从狩猎动机到结局收束，逐层拆开暗黑童话第二章猎人的叙事逻辑。</p>
+    </div>
+
+    <div class="reading">
+      <article class="prose">
+        <h3>一、猎人的登场：先闻弓弦，后见其人</h3>
+        <p>
+          第二章开篇用了三页篇幅只写声音：弓弦绷紧、箭羽擦过树皮、雪地上积雪被压出的浅坑。暗黑童话第二章猎人真正的第一次出场，其实是“被听见”的。这种处理让猎人先成为一种环境，再成为一个角色——当读者已经习惯了森林里的紧张感，他才从树影里走出来，戴着磨损的皮手套，腰间挂着一串刻了记号的木牌。
+        </p>
+        <p>
+          这些木牌是全章最重要的符号。每一块代表一个被“清点”过的对象，猎人不靠记忆，只靠标记。暗黑童话第二章猎人的可怕之处就在于，他从不动用愤怒：愤怒是会被消耗的，而规程不会。
+        </p>
+
+        <h3>二、猎场设定：一座会修改规则的森林</h3>
+        <p>
+          第二章把森林划分成三个同心区域：外圈的“灰环”供人迷路，中圈的“哨带”悬挂风铃与旧木牌，内圈的“心场”则终年不见日光。猎人只在灰环与哨带之间活动，从不进入心场。这个克制是刻意的——他清楚心场里有什么，也知道自己不该进去。
+        </p>
+        <p>
+          由此，暗黑童话第二章猎人的世界观呈现出一种微妙的权力结构：他并非森林的主人，只是森林的基层执行者。真正的主宰藏在更深处，而猎人选择了与它合作，而不是对抗。这一点让整个第二章的政治隐喻远超一般童话的“勇敢者战胜恶龙”套路。
+        </p>
+
+        <blockquote>
+          我不恨你们，我只是把该数的东西数清楚。
+          <cite>—— 暗黑童话第二章猎人 第四章台词</cite>
+        </blockquote>
+
+        <h3>三、与女孩的对手戏：狩猎与反狩猎的错位</h3>
+        <p>
+          全章最被反复讨论的是猎人与那个提灯女孩的两场对话。女孩以为猎人是来杀她的，猎人却只是问她三件事：灯里的火从哪里来、走过哪几条路、有没有听见风铃响。问完，他放她走。
+        </p>
+        <p>
+          猎人的判断标准完全基于档案，而不是善恶。暗黑童话第二章猎人建立的这套筛选机制，让“被放过”与“被猎杀”之间不再有道德差别，只剩下是否符合清点条件。这也是本章真正令人不安的地方：一个只讲流程的狩猎系统，往往比一个疯狂的猎人更难逃离。
+        </p>
+
+        <h3>四、结局的收束：弓放下了，规矩没有</h3>
+        <p>
+          第二章结尾，猎人把弓挂回树上，留下半截没有射出的箭。这一细节被大量读者解读为“拒绝执行”，但在叙事上更像是“轮到别人执行”。暗黑童话第二章猎人在这里完成了一个循环：他放过了一个人，却为此在心里重新画了一条线，而下一位猎人会沿着这条线继续走。
+        </p>
+        <p>
+          如果只看情节，这一章是一次失败的狩猎；如果看结构，它是整个故事从“童话”转向“秩序寓言”的那一级台阶。暗黑童话第二章猎人，正是这级台阶上最关键的一块石头。
+        </p>
+
+        <h3>五、意象系统：木牌、风铃、灰雪</h3>
+        <ul>
+          <li><strong>木牌</strong>：清点与登记，象征把生命转化为条目。</li>
+          <li><strong>风铃</strong>：哨带的边界信号，声音即法规。</li>
+          <li><strong>灰雪</strong>：落在肩头却不融化，暗示猎人与森林之间已经是一种共生的冷。</li>
+          <li><strong>半截箭</strong>：未完成的狩猎，也是留给下一章的伏笔。</li>
+        </ul>
+      </article>
+
+      <aside class="aside-card" aria-label="章节要点与标签">
+        <h3>阅读提示</h3>
+        <p style="font-size:.9rem;color:var(--muted);margin:0 0 .9rem">
+          点击下方标签，可在人物档案区按关键词筛选对应条目。
+        </p>
+        <div class="tag-list" id="tagList">
+          <button class="tag selected" data-tag="all">全部</button>
+          <button class="tag" data-tag="hunter">猎人</button>
+          <button class="tag" data-tag="rule">规程</button>
+          <button class="tag" data-tag="forest">森林</button>
+          <button class="tag" data-tag="girl">灯女孩</button>
+        </div>
+        <h3>章节目录</h3>
+        <ol class="toc">
+          <li><a href="#overview">章节概览</a></li>
+          <li><a href="#reading">猎场解读</a></li>
+          <li><a href="#cast">人物档案</a></li>
+          <li><a href="#lore">道具与规则</a></li>
+          <li><a href="#voices">从业者说</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Cast / cards -->
+  <section class="section container" id="cast" aria-labelledby="cast-title">
+    <div class="section-head">
+      <span class="kicker">CHARACTER FILES</span>
+      <h2 id="cast-title">人物档案：暗黑童话第二章猎人及其关联者</h2>
+      <p>以下条目对应第二章出现的核心人物与群体，支持按关键词搜索与分类筛选，并可点击爱心记录你的偏好。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <label for="castSearch" class="sr-only" style="position:absolute;left:-9999px">搜索人物档案</label>
+        <input id="castSearch" type="search" placeholder="搜索：猎人 / 木牌 / 灯女孩 …" autocomplete="off">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+      <div class="filter-chips" id="filterChips">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="hunter">猎人阵营</button>
+        <button class="chip" data-cat="rule">规程派</button>
+        <button class="chip" data-cat="forest">森林居民</button>
+        <button class="chip" data-cat="girl">灯女孩</button>
+      </div>
+    </div>
+
+    <div class="card-grid" id="cardGrid">
+
+      <article class="card" data-cat="hunter" data-tags="猎人 规程 木牌">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="暗黑童话第二章猎人站在林间，腰间挂着刻记号的木牌" loading="lazy">
+          <span class="card-badge">核心角色</span>
+        </div>
+        <div class="card-body">
+          <h3>第二章猎人 · 无名者</h3>
+          <p>全章出场七次，台词不足四十句。他不透露姓名，只出示木牌编号。狩猎动机始终指向“清点”，而非复仇，这让他比任何怪物都更难被定义。</p>
+          <div class="card-foot">
+            <button class="heart" data-count="128" aria-pressed="false">♥ <span>128</span></button>
+            <button class="btn-mini" data-copy="chapter02-hunter">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="girl" data-tags="灯女孩 灰环 风铃">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="提灯女孩穿过薄雾覆盖的树林，对应暗黑童话第二章猎人中与猎人对话的女孩" loading="lazy">
+          <span class="card-badge">被清点者</span>
+        </div>
+        <div class="card-body">
+          <h3>提灯女孩</h3>
+          <p>灯里的火是她从第一章带出来的唯一物件。她在灰环里绕行两次，最终被猎人问完三个问题后放行，成为第二章唯一活着走出哨带的人。</p>
+          <div class="card-foot">
+            <button class="heart" data-count="96" aria-pressed="false">♥ <span>96</span></button>
+            <button class="btn-mini" data-copy="chapter02-girl">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="rule" data-tags="规程 哨带 风铃">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=700&q=70" alt="暗黑童话第二章猎人的哨带区域，树枝上悬挂着风铃与旧木牌" loading="lazy">
+          <span class="card-badge">规则系统</span>
+        </div>
+        <div class="card-body">
+          <h3>哨带与风铃制度</h3>
+          <p>哨带以风铃为界，铃声响起即表示有人越界。它不惩罚越界者，只负责记录。正是这种“只记录不审判”的设计，构成了暗黑童话第二章猎人最冷的底色。</p>
+          <div class="card-foot">
+            <button class="heart" data-count="74" aria-pressed="false">♥ <span>74</span></button>
+            <button class="btn-mini" data-copy="chapter02-bell">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="forest" data-tags="森林 心场 灰雪">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=700&q=70" alt="冬季森林深处的浓密树影，呈现暗黑童话第二章猎人的心场环境" loading="lazy">
+          <span class="card-badge">场景</span>
+        </div>
+        <div class="card-body">
+          <h3>心场：猎人也不进入的地方</h3>
+          <p>心场终年无光，猎人连弓都不带进去。他对心场的回避，是第二章留下的最大悬念，也解释了为什么整座森林的狩猎始终像一次“被允许的清扫”。</p>
+          <div class="card-foot">
+            <button class="heart" data-count="61" aria-pressed="false">♥ <span>61</span></button>
+            <button class="btn-mini" data-copy="chapter02-heart">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="hunter" data-tags="猎人 老猎户 传承">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="黄昏山林边缘的猎人小屋与挂起的旧弓，暗黑童话第二章猎人的传承线索" loading="lazy">
+          <span class="card-badge">前情线索</span>
+        </div>
+        <div class="card-body">
+          <h3>上一任猎户</h3>
+          <p>第二章只用一张磨损的木牌和一句回忆交代他的存在。暗黑童话第二章猎人的规程并非自创，而是接续而来——这套制度在他之前已经运转了很久。</p>
+          <div class="card-foot">
+            <button class="heart" data-count="45" aria-pressed="false">♥ <span>45</span></button>
+            <button class="btn-mini" data-copy="chapter02-elder">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="rule" data-tags="规程 木牌 编号">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="悬挂着编号木牌的老树，象征暗黑童话第二章猎人的清点制度" loading="lazy">
+          <span class="card-badge">道具系统</span>
+        </div>
+        <div class="card-body">
+          <h3>编号木牌</h3>
+          <p>每块木牌正面刻编号、背面刻日期。读者可以从编号跳号推断出被清点者的数量，这成为第二章最含蓄也最沉重的信息来源。</p>
+          <div class="card-foot">
+            <button class="heart" data-count="88" aria-pressed="false">♥ <span>88</span></button>
+            <button class="btn-mini" data-copy="chapter02-plate">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Lore dark band -->
+  <section class="dark" id="lore" aria-labelledby="lore-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">RULES &amp; OBJECTS</span>
+        <h2 id="lore-title">道具与规则：暗黑童话第二章猎人的三件套</h2>
+        <p>弓、木牌、风铃。三件看似普通的物件，构成了第二章全部的行动逻辑。</p>
+      </div>
+      <div class="quote-grid">
+        <div class="quote-card">
+          <div class="mark">“</div>
+          <p>弓并不常被拉满。它在第二章里更常作为一种宣示：只要我背着它，森林里的秩序就还在运转。它约束的是人，不是怪物。</p>
+          <div class="who">弓 · 威慑而非杀戮</div>
+        </div>
+        <div class="quote-card">
+          <div class="mark">“</div>
+          <p>木牌上的编号从不重复。猎人每放下一个人，就会把牌子翻到背面。这个动作比任何台词都清楚地说明了他对这一章的态度。</p>
+          <div class="who">木牌 · 清点而非审判</div>
+        </div>
+        <div class="quote-card">
+          <div class="mark">“</div>
+          <p>风铃是森林里唯一会主动发声的东西。它替猎人说话，替规程报时，也替那些走错路的人喊了一声来不及的警告。</p>
+          <div class="who">风铃 · 边界既是提醒</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section class="section container" id="voices" aria-labelledby="voices-title">
+    <div class="section-head">
+      <span class="kicker">READER NOTES</span>
+      <h2 id="voices-title">读者与从业者说：关于暗黑童话第二章猎人的四种读法</h2>
+      <p>同一章节在不同读者眼里呈现出完全不同的侧重，以下四种读法最具代表性。</p>
+    </div>
+    <div class="card-grid">
+      <article class="card">
+        <div class="card-body">
+          <h3>读法一：秩序寓言</h3>
+          <p>把猎人看作一套制度的人格化。第二章不写恶，只写流程；不写命运，只写登记。这种冷峻的处理方式，使章节的余味远长于一次单纯的猎杀场面。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>读法二：身份倒置</h3>
+          <p>猎人从头到尾都在被森林使用。他以为自己在执行规程，实际上他的每一次宽容都被记在系统的账上。放走女孩，反而让清点名单更加严密。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>读法三：童话的反写</h3>
+          <p>传统童话里的猎人总是拯救者。暗黑童话第二章猎人把所有拯救行为改成程序性放行，读者由此意识到：真正的恐怖不是没人来救，而是救援被写进了条款。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>读法四：留白的胜利</h3>
+          <p>全章没有解释心场，没有解释老猎户，也没有解释为什么偏偏是第二章。正是这些空白，让暗黑童话第二章猎人具备了下一次重读时的第二次解读空间。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>延伸观察：节奏控制</h3>
+          <p>第二章的段落长度明显短于第一章，长句几乎全部集中在猎人出场时。节奏上的这种“紧缩—舒张”，让狩猎动作与心理描写各自成立，互不干扰。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>延伸观察：声音设计</h3>
+          <p>弓弦、风铃、雪落、木牌相碰，四种声音贯穿全章。读者闭上眼也能回忆起第二章的听觉轮廓，这也是暗黑童话第二章猎人常被改编成音频作品的原因。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section container" id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faq-title">常见问答：关于暗黑童话第二章猎人的疑问</h2>
+      <p>点击问题展开答案。</p>
+    </div>
+
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">暗黑童话第二章猎人为什么放走提灯女孩？ <span class="icon">+</span></button>
+        <div class="faq-a"><p>因为他的判断依据是档案而非善恶。女孩符合“被登记但未越界”的条件，放行并不代表宽容，而是规程允许的结果。这一点恰恰是本章最冷的地方。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">猎人的弓为什么从来没有真正射出？ <span class="icon">+</span></button>
+        <div class="faq-a"><p>弓在第二章承担的是秩序宣示功能。叙事上不发射，是为了把暴力从画面中抽离，让读者把注意力放在规程本身，而不是某一次具体的杀戮。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">心场为什么不进入？ <span class="icon">+</span></button>
+        <div class="faq-a"><p>心场是第二章刻意保留的空白。猎人回避它，说明他的权限有明确边界，也说明这套狩猎制度并非他自己制定。空白留给后续章节填补。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">木牌的编号有什么讲究？ <span class="icon">+</span></button>
+        <div class="faq-a"><p>编号中存在跳号。读者可以据此推断出未被描写的清点事件，这比直接罗列死亡数字更有压迫感，也让暗黑童话第二章猎人的世界显得一直在背景中运转。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">这一章的阅读顺序有建议吗？ <span class="icon">+</span></button>
+        <div class="faq-a"><p>建议按章节原序阅读，先听完第一章的环境描写，再进入第二章的哨带与风铃。若时间有限，可先读猎人与女孩的两场对话，再回头补足狩猎规则部分。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>暗黑童话第二章猎人</h4>
+        <p style="margin:0;color:#8f97a8;font-size:.88rem;line-height:1.85">
+          一个专注暗黑童话第二章猎人章节解读、猎人人设分析与猎场规则梳理的专题站点。所有内容围绕猎人的动机、木牌编号与哨带规程展开，帮助读者建立完整的第二章阅读坐标。
+        </p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#overview">章节概览</a></li>
+          <li><a href="#reading">猎场解读</a></li>
+          <li><a href="#cast">人物档案</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关专题</h4>
+        <ul>
+          <li><a href="#lore">弓与木牌</a></li>
+          <li><a href="#lore">哨带风铃</a></li>
+          <li><a href="#voices">四种读法</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 暗黑童话第二章猎人专题 · 内容仅为章节解读与阅读参考</span>
+      <span>专题更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "暗黑童话第二章猎人",
+      "url": "https://example.com/dark-fairy-tale-chapter-2-hunter",
+      "description": "暗黑童话第二章猎人专题：解析猎人登场动机、猎场设定与章节叙事结构。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Article",
+      "headline": "暗黑童话第二章猎人：夜晚不再出版童话",
+      "about": "暗黑童话第二章猎人",
+      "keywords": "暗黑童话第二章猎人,暗黑童话猎人,猎人暗黑童话,暗黑童话第二章解析",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "author": { "@type": "Organization", "name": "暗黑童话第二章猎人社" }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片筛选 + 搜索 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('castSearch');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var tags = (card.getAttribute('data-tags') || '') + ' ' + card.textContent.toLowerCase();
+      var matchCat = (activeCat === 'all') || (cat === activeCat);
+      var matchQ = !q || tags.toLowerCase().indexOf(q) !== -1;
+      var ok = matchCat && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var empty = grid.querySelector('.empty-state');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty-state';
+        empty.textContent = '没有匹配的档案条目，换个关键词试试，或点击“全部”查看所有人物。';
+        grid.appendChild(empty);
+      }
+      empty.style.display = '';
+    }else if(empty){
+      empty.style.display = 'none';
+    }
+  }
+
+  document.getElementById('filterChips').addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    this.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    activeCat = btn.getAttribute('data-cat');
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    showToast(q ? '已按“' + q + '”筛选人物档案' : '已显示全部人物档案');
+  });
+
+  /* 侧栏标签联动筛选 */
+  var tagList = document.getElementById('tagList');
+  tagList.addEventListener('click', function(e){
+    var tag = e.target.closest('.tag');
+    if(!tag) return;
+    var val = tag.getAttribute('data-tag');
+    tagList.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('selected'); });
+    tag.classList.add('selected');
+    searchInput.value = (val === 'all') ? '' : tag.textContent.trim();
+    activeCat = 'all';
+    document.querySelectorAll('#filterChips .chip').forEach(function(c){
+      c.classList.toggle('active', c.getAttribute('data-cat') === 'all');
+    });
+    applyFilter();
+    document.getElementById('cast').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+
+  /* 点赞 */
+  grid.addEventListener('click', function(e){
+    var heart = e.target.closest('.heart');
+    if(!heart) return;
+    var span = heart.querySelector('span');
+    var base = parseInt(heart.getAttribute('data-count'), 10) || 0;
+    var on = heart.classList.toggle('on');
+    heart.setAttribute('aria-pressed', on ? 'true' : 'false');
+    span.textContent = on ? (base + 1) : base;
+    if(on) showToast('已记录你的偏好，当前 ' + (base + 1) + ' 人喜欢');
+  });
+
+  /* 复制链接 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.btn-mini');
+    if(!btn) return;
+    var key = btn.getAttribute('data-copy');
+    var url = location.origin + location.pathname + '#' + key;
+    var done = function(){ showToast('档案链接已复制到剪贴板'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['overview','reading','cast','lore','voices','faq'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          document.querySelectorAll('#mainNav a').forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
